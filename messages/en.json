@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "projects": "Projects",
+    "solutions": "Solutions"
+  },
+  "hero": {
+    "title": "Revolutionary Logistics Solutions for Modern Business",
+    "subtitle": "Transform your supply chain with cutting-edge technology and unparalleled service excellence. We deliver beyond expectations.",
+    "cta": "Get Started",
+    "learn_more": "Learn More",
+    "trusted_by": "Trusted by 500+ companies worldwide"
+  },
+  "services": {
+    "title": "Our Premium Services",
+    "subtitle": "Comprehensive solutions tailored to your business needs",
+    "freight": {
+      "title": "Freight Transportation",
+      "description": "End-to-end freight solutions with real-time tracking and guaranteed delivery times."
+    },
+    "logistics": {
+      "title": "Supply Chain Management",
+      "description": "Optimize your supply chain with our advanced analytics and management systems."
+    },
+    "warehousing": {
+      "title": "Smart Warehousing",
+      "description": "State-of-the-art warehouse facilities with automated inventory management."
+    },
+    "consulting": {
+      "title": "Strategic Consulting",
+      "description": "Expert advice to streamline operations and reduce costs across your business."
+    }
+  },
+  "stats": {
+    "deliveries": "Successful Deliveries",
+    "clients": "Happy Clients",
+    "countries": "Countries Served",
+    "uptime": "System Uptime"
+  },
+  "about": {
+    "title": "Leading the Future of Logistics",
+    "description": "With over a decade of experience and cutting-edge technology, we're revolutionizing how businesses handle their logistics needs.",
+    "mission": "Our mission is to provide innovative, reliable, and sustainable logistics solutions that drive business growth.",
+    "vision": "To be the global leader in intelligent logistics and supply chain management."
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to transform your logistics? Let's discuss your needs.",
+    "name": "Full Name",
+    "email": "Email Address",
+    "message": "Message",
+    "send": "Send Message",
+    "phone": "+1 (555) 123-4567",
+    "address": "123 Business Ave, New York, NY 10001"
+  },
+  "footer": {
+    "description": "Your trusted partner in logistics excellence. Delivering solutions that matter.",
+    "quick_links": "Quick Links",
+    "services_title": "Services",
+    "connect": "Connect With Us",
+    "rights": "All rights reserved."
+  }
+}
